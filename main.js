@@ -71,7 +71,7 @@ client.once("clientReady", () => {
 client.on('messageCreate', async (message) => {
     if (message.author.bot) return;
 
-    const targetChannelId = '1522218780829290648';
+    const targetChannelId = '1466333815181021336';
 
     if (message.channel.id !== targetChannelId) return;
 
