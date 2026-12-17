@@ -35,7 +35,7 @@ async function chatWithGemini(channelId, userMessage) {
         'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-        model: 'google/gemini-2.5-flash',
+        model: 'openrouter/free',
         messages: messages,
         max_tokens: 150 // Вот эта строка решит проблему с ошибкой 402
       }),
